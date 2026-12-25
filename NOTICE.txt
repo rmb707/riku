@@ -1,0 +1,11 @@
+Riku English 110M v4
+Copyright NorfBay LLC. Licensed under CC-BY-4.0: https://creativecommons.org/licenses/by/4.0/
+
+Riku is a modified version of NVIDIA's parakeet-tdt_ctc-110m
+(https://huggingface.co/nvidia/parakeet-tdt_ctc-110m), by NVIDIA NeMo and Suno.ai,
+licensed under CC-BY-4.0. Changes: fine-tuned for English dictation, converted to
+ONNX, and compressed to 4-bit and 8-bit weights.
+
+Training speech: LibriSpeech, AMI Meeting Corpus and VCTK (CC-BY-4.0), VoxPopuli
+(CC0-1.0) and YODAS-Granary (CC-BY-3.0).
+No user or owner recordings were used.
